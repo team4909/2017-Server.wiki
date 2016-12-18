@@ -1,0 +1,2 @@
+- 6 Android Devices (capable of Bluetooth)
+- Laptop running Ubuntu Desktop (capable of Bluetooth)
