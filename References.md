@@ -1,2 +1,2 @@
 - OBEX File Mount (http://askubuntu.com/a/204726)
-- SimpleFil Plugin Usage (https://github.com/uniclau/SimpleFile/blob/master/README.md)
+- SimpleFile Plugin Usage (https://github.com/uniclau/SimpleFile/blob/master/README.md)
