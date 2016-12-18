@@ -1,2 +1,2 @@
 - OBEX File Mount (http://askubuntu.com/a/204726)
-- SimpleFile Cordova Plugin Usage (https://github.com/uniclau/SimpleFile/blob/master/README.md)
+- SimpleFil Plugin Usage (https://github.com/uniclau/SimpleFile/blob/master/README.md)
