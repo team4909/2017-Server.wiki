@@ -2,6 +2,7 @@
 - [X] Bluetooth OBEX
 - [ ] Bluetooth PAN
 - [ ] Bluetooth DUN
+- [ ] Bluetooth Custom
 - [X] USB
 
 # Unidirectional
