@@ -1,2 +1,2 @@
 - 6 Android Devices (capable of Bluetooth)
-- Laptop running Ubuntu Desktop v16.04 LTS (capable of Bluetooth)
+- Laptop running [Ubuntu Desktop v16.04 LTS](https://www.ubuntu.com/download/desktop/thank-you?country=US&version=16.04.1&architecture=amd64) (capable of Bluetooth)
