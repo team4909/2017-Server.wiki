@@ -1,4 +1,4 @@
 - 6 [Amazon Fire Tablets, 7"](http://a.co/23F0rNy)
 - Laptop
  - [Ubuntu Desktop v16.04 LTS](https://www.ubuntu.com/download/desktop)
- - [Bluetooth v4.x Adapter](https://www.amazon.com/gp/product/B007Q45EF4/ref=oh_aui_detailpage_o07_s00?ie=UTF8&psc=1)
+ - [Bluetooth v4.x Adapter](http://a.co/fmJrtQR)
