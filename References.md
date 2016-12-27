@@ -5,3 +5,4 @@
 - [Node.JS API - Read Dir](https://nodejs.org/api/fs.html#fs_fs_readdirsync_path_options)
 - [Node.JS API - Exec. Child Processes](https://nodejs.org/api/child_process.html#child_process_child_process_execsync_command_options)
 - [MongoDB Installation](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)
+- [MongoDB NPM Module Basic Usage](https://www.npmjs.com/package/mongodb)
