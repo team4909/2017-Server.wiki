@@ -1,2 +1,2 @@
-- 6 Android Devices (capable of Bluetooth)
+- 6 [Amazon Fire Tablets, 7"](http://a.co/23F0rNy)
 - Laptop running [Ubuntu Desktop v16.04 LTS](https://www.ubuntu.com/download/desktop) (capable of Bluetooth)
