@@ -7,3 +7,4 @@
 - [MongoDB Installation](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)
 - [MongoDB NPM Module Basic Usage](https://www.npmjs.com/package/mongodb)
 - [TBA Match Data](https://gist.github.com/roshanr10/cd1ea8ca4407ae87f934290005efd3d0)
+- [Child Properties via Dot Notation](http://stackoverflow.com/a/8052100)
