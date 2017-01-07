@@ -4,8 +4,8 @@
 - undo button in top bar
 
 ## Field types
-- Increment Button
-- Checkbox
-- Radio Input
-- Text (single/multiline)
-- Number
+- [ ] Increment/Decrement Button
+- [ ] Checkbox
+- [ ] Radio Input
+- [X] Text (resizing)
+- [X] Number
