@@ -11,7 +11,7 @@
 - [Node.JS v6.x.x](https://nodejs.org)
 
 ## Data Transfer and Storage
-- `sudo apt-get install obexfs` [v0.11-2](http://packages.ubuntu.com/xenial/obexfs)
- - Ubuntu Package, Standard APT repositories
+- `sudo apt-get install obexfs` v0.11-2
+ - [Ubuntu Package, Standard APT repositories](http://packages.ubuntu.com/xenial/obexfs)
 - [Node.JS v6.x.x](https://nodejs.org)
 - [MongoDB v3.x.x](https://www.mongodb.com)
