@@ -4,7 +4,7 @@
  - [SimpleFile Plugin](https://github.com/uniclau/SimpleFile)
  - [Device Plugin](Standard Cordova Repository)
 - [jQuery v3.x.x](https://jquery.com)
-- ESFileExplorer Bluetooth FTP OBEX Server
+- [ESFileExplorer: Bluetooth FTP OBEX Server](http://a.co/0T5aKZn)
 
 ## Web UI
 - [Twitter Bootstrap v3.x.x](http://getbootstrap.com)
